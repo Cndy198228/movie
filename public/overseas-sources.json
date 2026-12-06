@@ -8,14 +8,6 @@
   "priority": 4
  },
  {
-  "id": "baofeng",
-  "name": "暴风资源",
-  "baseUrl": "https://bfzyapi.com/api.php/provide/vod",
-  "group": "normal",
-  "enabled": true,
-  "priority": 5
- },
- {
   "id": "modu",
   "name": "魔都资源",
   "baseUrl": "https://www.mdzyapi.com/api.php/provide/vod",
@@ -62,14 +54,6 @@
   "group": "normal",
   "enabled": true,
   "priority": 24
- },
- {
-  "id": "baofeng2",
-  "name": "暴风APP",
-  "baseUrl": "https://app.bfzyapi.com/api.php/provide/vod",
-  "group": "normal",
-  "enabled": true,
-  "priority": 30
  },
  {
   "id": "yinghua",
